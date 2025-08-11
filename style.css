@@ -1,0 +1,29 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffd7fd;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  center {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(148, 65, 137, 0.671);
+    max-width: 400px;
+    margin: auto;
+  }
+  
+  label {
+    font-size: 1.2em;
+    font-weight: bold;
+    display: block;
+    margin-top: 20px;
+  }
+  
+  p {
+    font-size: 1.5em;
+    color: #f17fe2;
+    margin-bottom: 10px;
+  }
